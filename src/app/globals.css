@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-sans: var(--font-sans), system-ui, -apple-system, sans-serif;
+
+  --color-cream: #FBF6E9;
+  --color-cream-dark: #F4ECD8;
+  --color-gold: #B8862F;
+  --color-gold-light: #E2BE5B;
+  --color-gold-dark: #8F651D;
+  --color-brown: #3D2B1F;
+  --color-brown-muted: #6B5344;
+}
+
+@layer utilities {
+  .gold-gradient-btn {
+    background: linear-gradient(90deg, #E5C466 0%, #C99838 50%, #B8862F 100%);
+    transition: all 0.25s ease;
+  }
+  .gold-gradient-btn:hover {
+    background: linear-gradient(90deg, #ECCE76 0%, #D3A342 50%, #C18F35 100%);
+    box-shadow: 0 6px 20px rgba(184, 134, 47, 0.28);
+    transform: translateY(-1px);
+  }
+  .gold-text-gradient {
+    background: linear-gradient(180deg, #C99A3B 0%, #9E6E1E 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .gold-border-strip {
+    border-top: 1.5px solid #C99838;
+    border-bottom: 1.5px solid #C99838;
+  }
+}
+
+/* Smooth subtle animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.45s ease-out forwards;
+}
+
+/* Custom scrollbar for warm luxury feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FBF6E9;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4B475;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8862F;
+}
